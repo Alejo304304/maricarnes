@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="es-CO">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#c51c16">
+  <meta name="description" content="Mari Carnes Frías. Preparados artesanales, 100% naturales y llenos de sabor. Consulta nuestro menú y reserva por WhatsApp.">
+  <meta property="og:title" content="Mari Carnes Frías">
+  <meta property="og:description" content="Preparados artesanales, 100% naturales y llenos de sabor.">
+  <link rel="icon" href="assets/avatar.webp" type="image/webp">
+  <link rel="stylesheet" href="styles.css">
+  <title>Mari Carnes Frías</title>
+  <script src="config.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main class="profile">
+    <header class="brand">
+      <img class="logo" src="assets/logo.webp" width="104" height="104" alt="Logo de Mari Carnes Frías">
+      <h1>Mari Carnes Frías</h1>
+      <p>Preparados artesanales, 100%<br> naturales y llenos de sabor.</p>
+    </header>
+    <nav class="links" aria-label="Enlaces de Mari">
+      <a class="link-card" id="whatsapp" href="https://wa.me/573188584737?text=Holaa%21%21%20Quiero%20reserva%20mi%20cena%20navide%C3%B1a%20con%20Mari." target="_blank" rel="noopener noreferrer">
+        <img class="social-icon" src="assets/whatsapp-icon.svg" width="44" height="44" alt="" aria-hidden="true">
+        <span>WhatsApp</span>
+        <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M9 18l6-6-6-6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+      <button type="button" class="menu-card" id="open-menu" aria-haspopup="dialog">
+        <img class="cover" src="assets/menu-portada.webp" width="810" height="590" alt="Portada del menú de Mari Carnes Frías">
+        <span class="menu-info"><span class="menu-title">Menú Mari</span><span class="menu-subtitle"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M6 3h8l4 4v14H6zM14 3v5h5M9 13h6M9 16h6"/></svg> PDF · 2 páginas</span><svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M9 18l6-6-6-6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      </button>
+      <a class="link-card" id="instagram" href="https://www.instagram.com/maricarnes_/" target="_blank" rel="noopener noreferrer">
+        <img class="social-icon" src="assets/instagram-icon.svg" width="44" height="44" alt="" aria-hidden="true">
+        <span class="link-text">Instagram <small>@maricarnes_</small></span>
+        <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M9 18l6-6-6-6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+    </nav>
+  </main>
+  <dialog id="menu-dialog" class="viewer" aria-labelledby="viewer-title">
+    <div class="viewer-header">
+      <div><h2 id="viewer-title">Menú Mari</h2><p>Consulta nuestros preparados artesanales</p></div>
+      <button type="button" id="close-menu" class="close" aria-label="Cerrar menú" autofocus>×</button>
+    </div>
+    <div id="viewer-tools" class="viewer-tools" hidden>
+      <div id="zoom-tools" class="zoom-tools" hidden><button type="button" id="zoom-out" aria-label="Reducir tamaño">−</button><button type="button" id="zoom-reset" aria-label="Ajustar al ancho">Ajustar</button><button type="button" id="zoom-in" aria-label="Ampliar tamaño">+</button></div>
+      <a id="open-pdf" target="_blank" rel="noopener noreferrer">Abrir PDF ↗</a>
+    </div>
+    <div id="viewer-content" class="viewer-content" tabindex="0" aria-label="Contenido del menú">
+      <p id="viewer-status" class="viewer-status" role="status" aria-live="polite"></p>
+      <div id="pdf-pages" class="pdf-pages"></div>
+      <iframe id="drive-frame" title="Menú Mari en Google Drive" hidden></iframe>
+    </div>
+    <footer class="viewer-footer"><a id="viewer-whatsapp" target="_blank" rel="noopener noreferrer">Reservar por WhatsApp</a></footer>
+  </dialog>
+</body>
+</html>
